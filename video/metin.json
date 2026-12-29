@@ -1,0 +1,18 @@
+[
+  {"id": "01", "soyle": "Radyo sinyaliyle resim çizilir mi?", "yazi": "Radyo sinyaliyle resim çizilir mi?"},
+  {"id": "02", "soyle": "Tateks ile çizilir.", "yazi": "TATEKS ile çizilir."},
+  {"id": "02b", "soyle": "Canlı ekrana düşen yazıyı da, kendisi okur.", "yazi": "Canlı ekrana düşen yazıyı da kendisi okur."},
+  {"id": "03","soyle": "Kü o yüz uydusunun dar bandı için, eski bir ölçü aleti gibi tasarlandı.", "yazi": "QO‑100 uydusunun dar bandı için, eski bir ölçü aleti gibi tasarlandı."},
+  {"id": "04", "soyle": "Bir yazı yazın.", "yazi": "Bir yazı yazın."},
+  {"id": "05", "soyle": "Bir resim açın.", "yazi": "Bir resim açın."},
+  {"id": "06", "soyle": "Ya da büyük tuvalde, fareyle kendiniz çizin.", "yazi": "Ya da büyük tuvalde, fareyle kendiniz çizin."},
+  {"id": "06b", "soyle": "Ay yıldız içinse, tek düğme yeter.", "yazi": "Ay yıldız içinse tek düğme yeter."},
+  {"id": "07", "soyle": "Çiz düğmesine basın. Program, resmi sese çevirir.", "yazi": "ÇİZ düğmesine basın. Program, resmi sese çevirir."},
+  {"id": "08", "soyle": "Bu ses, şelale ekranında satır satır yeniden resim olur.", "yazi": "Bu ses, şelale ekranında satır satır yeniden resim olur."},
+  {"id": "09", "soyle": "Üç ibreli gösterge; seviyeyi, bant genişliğini ve süreyi izler.", "yazi": "Üç ibreli gösterge seviyeyi, bant genişliğini ve süreyi izler."},
+  {"id": "10", "soyle": "Skalada, uydunun bant planı hazır.", "yazi": "Skalada uydunun bant planı hazır."},
+  {"id": "11", "soyle": "Lamba kırmızıysa, orada yayına çıkmayın.", "yazi": "Lamba kırmızıysa orada yayına çıkmayın."},
+  {"id": "12", "soyle": "Yeşilse, doğru bölümdesiniz.", "yazi": "Yeşilse doğru bölümdesiniz."},
+  {"id": "13", "soyle": "Sesi doğrudan telsizinize verin, ya da dosyaya kaydedin.", "yazi": "Sesi doğrudan telsizinize verin ya da dosyaya kaydedin."},
+  {"id": "14", "soyle": "Tateks. Tek dosya, kurulum yok. Açın, ve çizmeye başlayın.", "yazi": "Tek dosya, kurulum yok. Açın ve çizmeye başlayın."}
+]
