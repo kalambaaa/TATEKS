@@ -2,7 +2,9 @@
 
 QO‑100 dar bant için, eski ölçü aleti görünümlü bir şelale (waterfall) ressamı. Yazıyı, resmi ve fareyle çizdiğinizi SSB ses bandında bir sinyale çevirir; bu sinyal şelale ekranında yeniden resim olarak görünür.
 
-Tanıtım videosu: [TATEKS-tanitim.mp4](TATEKS-tanitim.mp4)
+https://github.com/user-attachments/assets/94e4c182-ba9c-4fe8-930a-34ca13e633ea
+
+Videoyu indir: [TATEKS-tanitim.mp4](TATEKS-tanitim.mp4?raw=true)
 
 ## Özellikler
 
